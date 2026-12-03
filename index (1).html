@@ -69,14 +69,14 @@ const SYSTEMS=[
  {id:1,n:'Sol',x:285,y:288,f:'sol',st:'ok',capital:true},
  {id:2,n:"Cameron's Reach",x:345,y:288,f:'indy',st:'ok'},
  {id:3,n:'Stafford',x:292,y:222,f:'indy',st:'ok'},
- {id:4,n:'Delmarva',aka:'Pompey',x:215,y:300,f:'sol',st:'ok'},
- {id:5,n:'Racket',aka:'Nova Centauri',x:315,y:255,f:'sol',st:'dying'},
+ {id:4,n:'Delmarva',aka:'Pompey',x:215,y:300,f:'indy',st:'ok'},
+ {id:5,n:'Racket',aka:'Nova Centauri',x:315,y:255,f:'indy',st:'dying'},
  {id:6,n:'Alphard',x:340,y:190,f:'indy',st:'ok'},
  {id:7,n:'Addhara',x:240,y:208,f:'indy',st:'ok'},
- {id:8,n:'Eidos',aka:'New Venice',x:180,y:210,f:'sol',st:'dead',note:'Later recolonized.'},
- {id:9,n:'Dore',aka:'Horatius',x:245,y:335,f:'sol',st:'ok'},
+ {id:8,n:'Eidos',aka:'New Venice',x:180,y:210,f:'indy',st:'dead',note:'Later recolonized.'},
+ {id:9,n:'Dore',aka:'Horatius',x:245,y:335,f:'indy',st:'ok'},
  {id:10,n:"Somer's Rock",x:205,y:365,f:'indy',st:'dying'},
- {id:11,n:'Brockton Bay',aka:"Marius's Tears",x:160,y:385,f:'sol',st:'dying',note:'Later recolonized.'},
+ {id:11,n:'Brockton Bay',aka:"Marius's Tears",x:160,y:385,f:'indy',st:'dying',note:'Later recolonized.'},
  {id:12,n:'Commonwealth',x:160,y:445,f:'indy',st:'dead'},
  {id:13,n:'Bethesda',x:75,y:385,f:'sol',st:'dead'},
  {id:14,n:'Old World',x:130,y:330,f:'indy',st:'dead'},
@@ -102,9 +102,9 @@ const SYSTEMS=[
 ];
 // [a, b, unconfirmed, waypoints]
 const LANES=[
- [28,27],[28,26],[26,27],[26,25],[25,27],
+ [28,27],[28,26],[26,27],[26,25],[25,27],[24,26,0,2]
  [25,7,0,1],[7,3],[29,22],[22,6,0,1],[6,2],
- [3,4],[3,5],[3,2],[5,1],[5,2],[5,4],[1,4],[1,2],[4,2],
+ [3,4],[3,5],[3,2],[5,1],[5,2],[5,4],[1,4],[1,2],[4,2],[1,3],[5,9],[3,6]
  [2,16],[4,9],[9,10],[10,11],[14,11],[16,17],[17,19],[19,20],[20,12],[17,18],
  [18,30,0,2],[30,31],[31,33],[33,32],
  [24,8,1,1],[8,7,1],[9,21,1],[21,16,1],[21,17,1],
